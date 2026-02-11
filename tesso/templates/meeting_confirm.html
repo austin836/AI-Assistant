@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family: Arial, sans-serif; line-height: 1.6; color: #333;">
+
+<p>Hi {{ contact_name|default("there", true) }},</p>
+
+<p>Great to hear back from you! I'm confirming our sample meeting:</p>
+
+<div style="background: #f5f5f5; padding: 15px; border-radius: 5px; margin: 15px 0;">
+  <strong>Meeting Details</strong><br>
+  📍 <strong>Location:</strong> {{ store_name }}{% if store_address %} — {{ store_address }}{% endif %}<br>
+  📅 <strong>Date & Time:</strong> {{ meeting_time }}<br>
+  ⏱️ <strong>Duration:</strong> ~15 minutes<br>
+  🥃 <strong>What I'll bring:</strong> {{ company_name }} samples + product info sheets
+</div>
+
+<p>If anything changes or you need to reschedule, just reply to this email. Looking forward to meeting you!</p>
+
+<p>
+{{ sender_name }}<br>
+{{ sender_title }}, {{ company_name }}<br>
+{{ sender_email }}
+</p>
+
+</body>
+</html>

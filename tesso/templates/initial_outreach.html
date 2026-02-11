@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family: Arial, sans-serif; line-height: 1.6; color: #333;">
+
+<p>Hi {{ contact_name|default("there", true) }},</p>
+
+<p>My name is {{ sender_name }}, {{ sender_title }} of <strong>{{ company_name }}</strong>. I'm reaching out because I think {{ store_name }} would be a fantastic partner for our product.</p>
+
+<p><strong>{{ company_name }}</strong> is a premium, ready-to-drink <strong>{{ company_description }}</strong> — a unique craft cocktail that's been gaining serious traction across New York. We blend high-quality tequila with rich espresso for a smooth, bold flavor that customers love.</p>
+
+<p>I'd love to set up a quick <strong>15-minute tasting / sample meeting</strong> at your store so you can try it firsthand. We've seen great sell-through at similar retailers and I think your customers would really enjoy it.</p>
+
+<p><strong>Would any of the following work for a quick visit?</strong></p>
+<ul>
+  <li>This week or next week — happy to work around your schedule</li>
+  <li>Morning or afternoon — whatever is most convenient</li>
+</ul>
+
+<p>I can bring samples and all the product info you'd need. Just reply to this email or give me a call at any time.</p>
+
+<p>Looking forward to connecting!</p>
+
+<p>
+Best,<br>
+{{ sender_name }}<br>
+{{ sender_title }}, {{ company_name }}<br>
+{{ sender_email }}
+</p>
+
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family: Arial, sans-serif; line-height: 1.6; color: #333;">
+
+<p>Hi {{ contact_name|default("there", true) }},</p>
+
+<p>I don't want to be a pest, so this will be my last follow-up for now. I genuinely believe <strong>{{ company_name }}</strong> would do well at {{ store_name }} — our {{ company_description }} has been a great addition to shelves across the state.</p>
+
+<p>If the timing isn't right, no worries at all. But if you'd like to learn more or schedule a tasting down the road, I'm always just an email away.</p>
+
+<p>Wishing you and {{ store_name }} all the best!</p>
+
+<p>
+{{ sender_name }}<br>
+{{ sender_title }}, {{ company_name }}
+</p>
+
+</body>
+</html>

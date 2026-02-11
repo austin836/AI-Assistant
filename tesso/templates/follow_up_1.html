@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family: Arial, sans-serif; line-height: 1.6; color: #333;">
+
+<p>Hi {{ contact_name|default("there", true) }},</p>
+
+<p>I wanted to follow up on my previous email about <strong>{{ company_name }}</strong> — our premium {{ company_description }}.</p>
+
+<p>I know things get busy, so I'll keep this short: I'd love to bring a sample by {{ store_name }} so you can try it. It only takes about 15 minutes and there's no obligation.</p>
+
+<p>Would any day this week or next work for a quick visit? I'm very flexible on timing.</p>
+
+<p>
+Best,<br>
+{{ sender_name }}<br>
+{{ sender_title }}, {{ company_name }}
+</p>
+
+</body>
+</html>

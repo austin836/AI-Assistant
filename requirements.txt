@@ -1,0 +1,29 @@
+# Google API / Gmail
+google-api-python-client==2.131.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.0
+
+# Web scraping
+requests==2.31.0
+beautifulsoup4==4.12.3
+lxml==5.2.1
+selenium==4.21.0
+webdriver-manager==4.0.1
+
+# Apollo API
+httpx==0.27.0
+
+# Scheduling and persistence
+apscheduler==3.10.4
+sqlalchemy==2.0.30
+
+# CLI and config
+click==8.1.7
+python-dotenv==1.0.1
+rich==13.7.1
+pydantic==2.7.1
+pydantic-settings==2.3.0
+
+# Utilities
+jinja2==3.1.4
+phonenumbers==8.13.35
